@@ -1,15 +1,15 @@
 # Go Studies
 
-* [FUNDAMENTOS](https://github.com/juliofilizzola/go_studies/Fundamentos)
+* [FUNDAMENTOS](https://github.com/juliofilizzola/go_studies/tree/main/Fundamentos)
 
-* [Concorrência](https://github.com/juliofilizzola/go_studies/Concorrência)
+* [Concorrência](https://github.com/juliofilizzola/go_studies/tree/main/Concorrência)
 
-* [Test](https://github.com/juliofilizzola/go_studies/Test)
+* [Test](https://github.com/juliofilizzola/go_studies/tree/main/Test)
 
-* [DB](https://github.com/juliofilizzola/go_studies/DB)
+* [DB](https://github.com/juliofilizzola/go_studies/tree/main/DB)
 
-* [HTTP](https://github.com/juliofilizzola/go_studies/HTTP)
+* [HTTP](https://github.com/juliofilizzola/go_studies/tree/main/HTTP)
 
-* [JSON](https://github.com/juliofilizzola/go_studies/JSON)
+* [JSON](https://github.com/juliofilizzola/go_studies/tree/main/JSON)
 
-* [CRUD](https://github.com/juliofilizzola/go_studies/CRUD)
+* [CRUD](https://github.com/juliofilizzola/go_studies/tree/main/CRUD)
